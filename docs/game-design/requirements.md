@@ -47,6 +47,12 @@ The user's description: “an incremental 2d side scroller game where your chara
 - Support L and R buttons for scrolling through shop tabs.
 - Support all four D-pad directions (up, down, left, right) to navigate purchasable options.
 
+## Item list ordering
+
+- In each item's original list, show equipped items first, followed by other purchased items, followed by unpurchased items.
+- Purchased items move ahead of unpurchased items whenever that list is viewed.
+- Ordering within each of these groups has not yet been specified.
+
 ## Tentative ideas
 
 - Cosmetics may also be purchasable with gold. This is a possibility, not a confirmed feature.
