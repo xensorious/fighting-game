@@ -31,6 +31,15 @@ The user's description: “an incremental 2d side scroller game where your chara
 - Dropped gold is automatically collected.
 - Gold can be spent on character upgrades, new pets, and new NPC warrior companions.
 
+## Item upgrades and behavior customization
+
+- First purchase a new item, then select/click that owned item to open its own upgrade screen.
+- The item's upgrade screen allows the player to boost stats and customize behavior.
+- Behavior customization includes purchasing different targeting modes and attack patterns; additional behavior types may be specified later.
+- Each behavior option is a one-time purchase.
+- Each behavior has a set price relative to the purchase price of the character itself. The exact pricing relationship has not yet been specified.
+- The term “item” is retained from the user's description. Which purchasable categories support this flow has not yet been specified.
+
 ## Bottom-screen shop and controls
 
 - The bottom screen constantly displays the shop where gold can be spent.
@@ -46,7 +55,8 @@ The user's description: “an incremental 2d side scroller game where your chara
 
 - Whether movement or combat is automatic, and any player combat input.
 - Combat mechanics and detailed enemy encounter behavior.
-- Specific upgrades, prices, rewards, and progression balancing.
+- Specific stat upgrades, behavior options, prices, rewards, and progression balancing.
+- Which item categories have individual upgrade screens, and how behavior prices relate to character prices.
 - Pet and NPC warrior companion behavior and limits.
 - Shop tab organization and the button used to confirm purchases.
 - Characters, setting, and specific visual style.
