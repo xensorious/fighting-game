@@ -13,12 +13,14 @@
 
 ## Core game concept
 
-- Genre: incremental 2D side scroller.
+- Genre: incremental 2.5D side scroller. This replaces the initial 2D direction.
+- Enemy encounters need depth positioning so groups can occupy more than a single horizontal line. The user's reason for the change is to accommodate groups of roughly 10 enemies without lining them up like a train.
+- The rendering technique, camera perspective, and exact depth/movement rules have not yet been specified.
 - Display the player's character on the Nintendo DS top screen.
 - Present the character in a cinematic-style animation.
 - The character endlessly runs to the right and encounters enemies.
 
-The user's description: “an incremental 2d side scroller game where your character is displayed in the top screen in a sort of cinematic animation just endlessly running to the right and encountering enemies”.
+The initial description established cinematic endless rightward running and enemy encounters; the user subsequently changed the presentation from 2D to 2.5D.
 
 ## Enemy encounters
 
