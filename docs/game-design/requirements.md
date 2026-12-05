@@ -40,12 +40,27 @@ The user's description: “an incremental 2d side scroller game where your chara
 - Each behavior has a set price relative to the purchase price of the character itself. The exact pricing relationship has not yet been specified.
 - The term “item” is retained from the user's description. Which purchasable categories support this flow has not yet been specified.
 
-## Bottom-screen shop and controls
+## Store tabs and controls
 
-- The bottom screen constantly displays the shop where gold can be spent.
+- Group purchasables into store tabs, including Weapons | Armor | Pets | Companions | Abilities.
+- Support L and R buttons for cycling through store tabs.
 - Support touch controls for the shop.
-- Support L and R buttons for scrolling through shop tabs.
 - Support all four D-pad directions (up, down, left, right) to navigate purchasable options.
+- The shop is no longer required to be constantly displayed on the bottom screen. How the player opens and closes it has not yet been specified.
+
+## Bottom-screen combat interaction
+
+- The bottom screen provides buttons that let the player interact with the action on the top screen.
+- Provide five ability slots, allowing five abilities to be equipped at once.
+- Abilities are attacks or support techniques that the player can manually activate when ready, subject to cooldowns.
+- These controls should give the player things to do between purchases rather than only watching and waiting for gold.
+
+## Attack button and sustained tapping
+
+- Provide a button the player can repeatedly tap/click to increase the character's attack.
+- Reward fast clicking sustained over time: the damage multiplier gradually increases as the player keeps clicking rapidly.
+- When the player stops clicking, the accumulated multiplier is lost.
+- Growth rate, maximum multiplier, required clicking speed, stop-detection timing, and exact reset behavior are not yet specified.
 
 ## Item list ordering
 
@@ -59,12 +74,14 @@ The user's description: “an incremental 2d side scroller game where your chara
 
 ## Details not yet specified
 
-- Whether movement or combat is automatic, and any player combat input.
+- Whether movement and baseline combat are automatic; manual ability activation and attack-button interaction are confirmed.
 - Combat mechanics and detailed enemy encounter behavior.
 - Specific stat upgrades, behavior options, prices, rewards, and progression balancing.
 - Which item categories have individual upgrade screens, and how behavior prices relate to character prices.
 - Pet and NPC warrior companion behavior and limits.
-- Shop tab organization and the button used to confirm purchases.
+- Final store tab organization, how to open/close the shop, and the button used to confirm purchases.
+- Specific abilities, cooldowns, activation controls, and ability-slot layout.
+- Attack-button multiplier balancing and the timing for losing it after clicking stops.
 - Characters, setting, and specific visual style.
 
 These are unspecified, not assumed requirements.
