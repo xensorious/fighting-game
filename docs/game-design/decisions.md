@@ -3,3 +3,7 @@
 ## 2026-12-05 — Plan before implementation
 
 User confirmed that the game framework must be established before creating assets or code. Maintain the specification in this folder. Implementation is awaiting user authorization.
+
+## 2026-12-05 — Replace the always-visible shop
+
+The user withdrew the requirement that the bottom screen always display the shop. The bottom screen now provides combat interaction through five equipped ability slots and a repeatedly clickable attack-boost button. The store remains part of the design, with category tabs navigable using L/R; how it is opened and closed remains unspecified. Sustained rapid clicking gradually increases a damage multiplier, which is lost when clicking stops.
