@@ -1,0 +1,14 @@
+# Nintendo DS build outputs
+/build/
+*.o
+*.d
+*.elf
+*.map
+*.nds
+*.gba
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
