@@ -46,11 +46,32 @@ The user's description: “an incremental 2d side scroller game where your chara
 - Support L and R buttons for cycling through store tabs.
 - Support touch controls for the shop.
 - Support all four D-pad directions (up, down, left, right) to navigate purchasable options.
-- The shop is no longer required to be constantly displayed on the bottom screen. How the player opens and closes it has not yet been specified.
+- Show named category tabs at the edge of the shop screen.
+- Open the shop using the Shop button on the Equipment page; B closes the shop.
+
+## Bottom-screen page navigation
+
+- Provide three main pages: Controls, Equipment, and Settings.
+- Support L/R navigation between these pages, including while on the Controls page.
+- Make L/R navigation controls available on the bottom-screen Controls page as well.
+- Unlike the shop, do not display named tabs at the screen edge for this main-page navigation.
+
+## Equipment page
+
+- Let the player change equipped items, pets, and other loadout choices.
+- Provide six buttons in a two-column by three-row layout for Weapons, Armor, Pets, Companions, Abilities, and Shop. Exact placement within the grid has not yet been specified.
+- Support up, down, left, and right D-pad navigation.
+- Selecting Shop opens the shop page; B closes the shop.
+
+## Settings page
+
+- Include audio toggles and sliders.
+- Include an on/off toggle for automatic ability activation.
+- Exact audio controls and automatic ability activation rules remain unspecified; additional settings may be defined later.
 
 ## Bottom-screen combat interaction
 
-- The bottom screen provides buttons that let the player interact with the action on the top screen.
+- The bottom-screen Controls page provides buttons that let the player interact with the action on the top screen.
 - Provide five ability slots, allowing five abilities to be equipped at once.
 - Abilities are attacks or support techniques that the player can manually activate when ready, subject to cooldowns.
 - These controls should give the player things to do between purchases rather than only watching and waiting for gold.
@@ -79,7 +100,9 @@ The user's description: “an incremental 2d side scroller game where your chara
 - Specific stat upgrades, behavior options, prices, rewards, and progression balancing.
 - Which item categories have individual upgrade screens, and how behavior prices relate to character prices.
 - Pet and NPC warrior companion behavior and limits.
-- Final store tab organization, how to open/close the shop, and the button used to confirm purchases.
+- Final store tab organization and the button used to confirm purchases.
+- Exact Equipment grid positions, detailed equipment selection flow, and page-navigation wrapping/order.
+- Specific audio settings and rules for automatic ability activation.
 - Specific abilities, cooldowns, activation controls, and ability-slot layout.
 - Attack-button multiplier balancing and the timing for losing it after clicking stops.
 - Characters, setting, and specific visual style.
