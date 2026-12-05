@@ -11,3 +11,7 @@ The user withdrew the requirement that the bottom screen always display the shop
 ## 2026-12-05 — Define page navigation and shop access
 
 Main bottom-screen pages are Controls, Equipment, and Settings, navigated using L/R without named edge tabs. Equipment has a two-column, three-row category-button grid including Shop. Shop opens from that button and closes with B; this resolves the previously unspecified shop access. Settings includes audio toggles/sliders and an automatic ability activation toggle.
+
+## 2026-12-05 — Replace 2D with 2.5D
+
+The user changed the game from a 2D side scroller to a 2.5D side scroller so enemy groups can spread into depth instead of forming one horizontal line. Rendering technique, perspective, and precise movement rules remain undecided.
